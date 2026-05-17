@@ -1,0 +1,6 @@
+{
+  "graphs": {
+    "medical_graph": "./app/graph.py:graph"
+  },
+  "dependencies": ["."]
+}
